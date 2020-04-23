@@ -7,7 +7,7 @@ perl -W -MGetopt::EX::termcolor::XTerm=test -e test
 ## Apple_Terminal
 ### Version 2.10 (433)
 ```
-$ perl -Ilib -W -MGetopt::EX::termcolor::XTerm=test -e test
+$ perl -W -MGetopt::EX::termcolor::XTerm=test -e test
      text_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
      text_background: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
          text_cursor: [ { 'max' => 65535 }, 37506, 37506, 37506 ]
@@ -23,9 +23,25 @@ highlight_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
 ## iTerm2
 ### Build 3.3.9
 ```
-$ perl -Ilib -W -MGetopt::EX::termcolor::XTerm=test -E test
+$ perl -W -MGetopt::EX::termcolor::XTerm=test -E test
      text_foreground: [ 199, 199, 199 ]
      text_background: [ 0, 0, 0 ]
+         text_cursor: n/a
+    mouse_foreground: n/a
+    mouse_background: n/a
+Tektronix_foreground: n/a
+Tektronix_background: n/a
+highlight_background: n/a
+    Tektronix_cursor: n/a
+highlight_foreground: n/a
+```
+
+## Windows10 PowerShell
+### unknown
+```
+$ perl -WMGetopt::EX::termcolor::XTerm=test -e test
+     text_foreground: n/a
+     text_background: n/a
          text_cursor: n/a
     mouse_foreground: n/a
     mouse_background: n/a
