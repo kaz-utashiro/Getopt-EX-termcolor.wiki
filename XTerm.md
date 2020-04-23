@@ -36,6 +36,22 @@ highlight_background: n/a
 highlight_foreground: n/a
 ```
 
+## mintty
+### 2.7.9
+```
+$ perl lib/Getopt/EX/termcolor/XTerm.pm
+     text_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
+     text_background: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+         text_cursor: [ { 'max' => 65535 }, 49087, 49087, 49087 ]
+    mouse_foreground: n/a
+    mouse_background: n/a
+Tektronix_foreground: n/a
+Tektronix_background: n/a
+highlight_background: n/a
+    Tektronix_cursor: n/a
+highlight_foreground: n/a
+```
+
 ## Windows10 PowerShell
 ### unknown
 ```
