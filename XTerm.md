@@ -51,3 +51,35 @@ highlight_background: n/a
     Tektronix_cursor: n/a
 highlight_foreground: n/a
 ```
+
+## Windows Terminal
+### Version: 0.10.781.0
+```
+$ perl -WMGetopt::EX::termcolor::XTerm=test -e test
+     text_foreground: n/a
+     text_background: n/a
+         text_cursor: n/a
+    mouse_foreground: n/a
+    mouse_background: n/a
+Tektronix_foreground: n/a
+Tektronix_background: n/a
+highlight_background: n/a
+    Tektronix_cursor: n/a
+highlight_foreground: n/a
+```
+
+## Windows10 cmd.exe
+### unknown
+```
+$ perl Getopt/EX/termcolor/XTerm.pm
+     text_foreground: n/a
+     text_background: n/a
+         text_cursor: n/a
+    mouse_foreground: n/a
+    mouse_background: n/a
+Tektronix_foreground: n/a
+Tektronix_background: n/a
+highlight_background: n/a
+    Tektronix_cursor: n/a
+highlight_foreground: n/a
+```
