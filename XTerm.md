@@ -53,8 +53,8 @@ highlight_foreground: n/a
 ```
 
 
-# TeraTerm
-## Version 4.93 (SVN# 6549)
+## TeraTerm
+### Version 4.93 (SVN# 6549)
 ```
 $ perl perl5/lib/perl5/Getopt/EX/termcolor/XTerm.pm
      text_foreground: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
