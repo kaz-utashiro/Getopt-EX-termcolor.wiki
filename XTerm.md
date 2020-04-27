@@ -52,6 +52,23 @@ highlight_background: n/a
 highlight_foreground: n/a
 ```
 
+
+# TeraTerm
+## Version 4.93 (SVN# 6549)
+```
+$ perl perl5/lib/perl5/Getopt/EX/termcolor/XTerm.pm
+     text_foreground: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+     text_background: [ { 'max' => 65535 }, 0, 0, 0 ]
+         text_cursor: n/a
+    mouse_foreground: n/a
+    mouse_background: n/a
+Tektronix_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
+Tektronix_background: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+highlight_background: n/a
+    Tektronix_cursor: n/a
+highlight_foreground: n/a
+```
+
 ## PuTTY
 ### Release 0.68
 ```
