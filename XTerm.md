@@ -55,6 +55,7 @@ highlight_foreground: n/a
 
 ## TeraTerm
 ### Version 4.93 (SVN# 6549)
+### Version 4.105 (SVN# 8433)
 ```
 $ echo $TERM
 xterm
