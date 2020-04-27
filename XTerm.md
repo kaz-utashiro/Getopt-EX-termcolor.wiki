@@ -4,6 +4,24 @@
 perl -W -MGetopt::EX::termcolor::XTerm=test -e test
 ```
 
+## XTerm
+### XTerm(326)
+```
+$ echo $TERM
+xterm
+$ perl perl5/lib/perl5/Getopt/EX/termcolor/XTerm.pm 
+     text_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
+     text_background: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+         text_cursor: [ { 'max' => 65535 }, 0, 0, 0 ]
+    mouse_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
+    mouse_background: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+Tektronix_foreground: [ { 'max' => 65535 }, 0, 0, 0 ]
+Tektronix_background: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+highlight_background: [ { 'max' => 65535 }, 0, 0, 0 ]
+    Tektronix_cursor: [ { 'max' => 65535 }, 0, 0, 0 ]
+highlight_foreground: [ { 'max' => 65535 }, 65535, 65535, 65535 ]
+```
+
 ## Apple_Terminal
 ### Version 2.10 (433)
 ```
